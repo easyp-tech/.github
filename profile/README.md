@@ -1,7 +1,3 @@
-<p>
-  <a href="https://easyp.tech"><img src="https://raw.githubusercontent.com/easyp-tech/.github/main/profile/logo.svg" alt="EasyP" height="56"></a>
-</p>
-
 # EasyP
 
 Open-source tooling for [Protocol Buffers](https://protobuf.dev): one CLI to lint `.proto` files, catch breaking changes, manage dependencies and generate code, and a service that runs the code-generation plugins so nobody has to install them.
