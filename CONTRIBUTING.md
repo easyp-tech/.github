@@ -13,7 +13,7 @@ Open an issue in the repository the problem belongs to. If you are not sure whic
 A bug report is easiest to act on when it has:
 
 - the version you run (`easyp --version`, an image tag or a commit);
-- your `easyp.yaml`, or the smallest part of it that still shows the problem;
+- your `easyp.yaml`, `easyp.gen.yaml`, and `protobuf.mod`, or the smallest part of them that still shows the problem;
 - the `.proto` input, cut down as far as you can;
 - what you expected and what happened, with the full error text.
 

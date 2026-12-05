@@ -4,26 +4,27 @@ Open-source tooling for [Protocol Buffers](https://protobuf.dev): one CLI to lin
 
 ```sh
 brew install easyp-tech/tap/easyp
+curl -fsSL https://easyp.tech/install.sh | sh
 ```
 
-[Documentation](https://easyp.tech/docs) · [Installation](https://easyp.tech/docs/introduction/install) · [Telegram](https://t.me/easyptech)
+[Documentation](https://easyp.tech/docs) · [Installation](https://easyp.tech/docs/introduction/install) · [Plugin Registry](https://plugins.easyp.tech) · [Roadmap](https://easyp.tech/en/roadmap) · [Telegram](https://t.me/easyptech)
 
 ## Start here
 
 | Repository | What it is |
 |---|---|
-| [easyp](https://github.com/easyp-tech/easyp) | The CLI: linter, breaking-change detector, code generator and Git-based package manager, configured in one `easyp.yaml`. |
-| [service](https://github.com/easyp-tech/service) | gRPC service that runs protobuf plugins for developers and CI. Ships as an image, a Helm chart and binaries. |
-| [actions](https://github.com/easyp-tech/actions) | GitHub Actions for `easyp lint` and `easyp breaking`. |
+| [easyp](https://github.com/easyp-tech/easyp) | The CLI: linter (44 rules), compiler-backed breaking-change detector (69 rules), code generator, Git-native MVS package manager (`protobuf.mod` / `protobuf.lock`, `easyp.yaml`, `easyp.gen.yaml`) and `easyp-mcp`. |
+| [service](https://github.com/easyp-tech/service) | gRPC service that runs protobuf plugins for developers and CI, powering [plugins.easyp.tech](https://plugins.easyp.tech). Ships as an image, a Helm chart and binaries. |
+| [actions](https://github.com/easyp-tech/actions) | Cross-platform GitHub Actions (`setup`, `validate-config`, `lint`, `breaking`, `generate`) and GitLab CI templates and components. |
 | [docs](https://github.com/easyp-tech/docs) | Source of [easyp.tech](https://easyp.tech), in English and Russian. |
 
 ## Compilers and plugins
 
 | Repository | What it is |
 |---|---|
-| [easyprotoc](https://github.com/easyp-tech/easyprotoc) | Protocol Buffers compiler in Go. Writes the same descriptor sets as `protoc`. Experimental. |
-| [protoc-gen-mcp](https://github.com/easyp-tech/protoc-gen-mcp) | Generates MCP servers (tools, prompts, resources) from `.proto` files for Go, Python, Kotlin, Java and TypeScript. |
-| [server](https://github.com/easyp-tech/server) | Self-hosted module registry that the `buf` CLI can use for `buf mod update`. |
+| [easyprotoc](https://github.com/easyp-tech/easyprotoc) | Pure-Go Protocol Buffers compiler (`proto2`, `proto3`, Editions 2023) with `protoc` descriptor parity, powering EasyP v1. |
+| [protoc-gen-mcp](https://github.com/easyp-tech/protoc-gen-mcp) | Generates MCP servers (tools, prompts, resources, OAuth, MCP Apps UI) from `.proto` files for Go, Python, TypeScript, Java, Kotlin and Swift. |
+| [server](https://github.com/easyp-tech/server) | Legacy self-hosted module proxy for `buf mod update` (superseded by native Git modules in EasyP v1 and [service](https://github.com/easyp-tech/service)). |
 
 ## For AI agents
 
